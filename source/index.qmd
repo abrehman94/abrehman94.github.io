@@ -24,11 +24,11 @@ listing:
 
 # Abdul Rehman 
 
-Linux systems and low-level software engineer with 10+ years of software development experience spanning Linux systems, C/C++, Rust, embedded systems, virtualization and networking. Experienced across the hardware/software boundary, including Linux kernel interfaces, PCI/VFIO, IOMMU/VT-d, UEFI, NVMe, interrupts, SMP, and Type-1 hypervisors.
+Linux systems and low-level software engineer with 10+ years of software development experience across Linux kernel interfaces, systems programming, virtualization, networking, and embedded platforms. Proficient in C/C++ and Rust, with hands-on experience in eBPF/SchedExt-based CPU scheduling, Linux userspace drivers, PCI/VFIO, IOMMU/VT-d, UEFI, NVMe, and SMP. 
 
-Recent systems research includes custom Linux CPU scheduling using eBPF/SchedExt and Rust for serverless workloads. Previously developed a userspace poll-mode driver for Google's gVNIC using C++, VFIO-PCI, and Linux kernel interfaces, and spent several years developing virtualization infrastructure for embedded Intel platforms.
+Developed workload-aware CPU scheduling for serverless systems, contributed to a Rust-based serverless platform with research published at ACM HPDC 2023, and built agentic infrastructure workflows integrating AI orchestration with Proxmox API automation for controlled Linux VM and network diagnostics. Combines deep hardware/software expertise with systems research, performance optimization, and infrastructure automation. 
 
-Canadian permanent resident seeking Linux systems, kernel, embedded Linux, networking, eBPF, and systems software roles in Canada.
+
 
   * [CV](./data/resume.pdf)
   * [Github Profile](https://github.com/abrehman94)
