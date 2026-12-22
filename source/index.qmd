@@ -62,11 +62,6 @@ This has been made possible by the recently introduced [sched_ext](https://githu
 
 -->
 
-# Publications 
-
-::: {#refs}
-:::
-
 # Projects
 
 ::: {#project-listings}
@@ -75,6 +70,11 @@ This has been made possible by the recently introduced [sched_ext](https://githu
 # Blog Posts
 
 ::: {#posts-listings}
+:::
+
+# Publications 
+
+::: {#refs}
 :::
 
 # Tools
